@@ -39,7 +39,7 @@
 
 ### Stats
 
-<img src="https://github-readme-stats-posed.vercel.app/api/top-langs/?username=ItsUnposed&layout=compact&hide_border=true&langs_count=6&card_width=900&bg_color=000000&title_color=ffffff&text_color=ffffff&v=5" width="100%" />
+<img src="https://github-readme-stats-posed.vercel.app/api/top-langs/?username=unposed&layout=compact&hide_border=true&langs_count=6&card_width=900&bg_color=000000&title_color=ffffff&text_color=ffffff&v=5" width="100%" />
 
 ---
 
