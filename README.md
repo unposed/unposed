@@ -3,9 +3,9 @@
 ██╗   ██╗███╗   ██╗██████╗  ██████╗ ███████╗███████╗██████╗ 
 ██║   ██║████╗  ██║██╔══██╗██╔═══██╗██╔════╝██╔════╝██╔══██╗
 ██║   ██║██╔██╗ ██║██████╔╝██║   ██║███████╗█████╗  ██║  ██║
-██║   ██║██║╚██╗██║██╔═══╝ ██║   ██║╚════██║██╔══╝  ██║  ██║
+██║   ██║██║╚██╗██║╔═══╝   ██║   ██║╚════██║██╔══╝  ██║  ██║
 ╚██████╔╝██║ ╚████║██║     ╚██████╔╝███████║███████╗██████╔╝
- ╚═════╝ ╚═╝  ╚═══╝╚═╝      ╚═════╝ ╚══════╝╚══════╝╚═════╝ 
+ ╚═════╝ ╚═╝  ╚═══╝╚═╝      ╚═════╝ ╚══════╝╚══════╝╚═════╝
 </pre>
 </div>
 
@@ -25,21 +25,40 @@
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,latex,java,bash&theme=dark" />
+<p>
+  <img src="https://skillicons.dev/icons?i=c&theme=dark" title="C" />
+  <img src="https://skillicons.dev/icons?i=cpp&theme=dark" title="C++" />
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" title="Python" />
+  <img src="https://skillicons.dev/icons?i=latex&theme=dark" title="LaTeX" />
+  <img src="https://skillicons.dev/icons?i=java&theme=dark" title="Java" />
+  <img src="https://skillicons.dev/icons?i=bash&theme=dark" title="Bash" />
+</p>
 
 **Embedded**
 
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark" />
+<p>
+  <img src="https://skillicons.dev/icons?i=arduino&theme=dark" title="Arduino" />
+  <img src="https://skillicons.dev/icons?i=raspberrypi&theme=dark" title="Raspberry Pi" />
+</p>
 
 **Tooling**
 
-<img src="https://skillicons.dev/icons?i=linux,debian,git,github,vscode&theme=dark" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="48" />
+<p>
+  <img src="https://skillicons.dev/icons?i=linux&theme=dark" title="Linux" />
+  <img src="https://skillicons.dev/icons?i=debian&theme=dark" title="Debian" />
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" title="Git" />
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" title="GitHub" />
+  <img src="https://skillicons.dev/icons?i=vscode&theme=dark" title="Visual Studio Code" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="48" title="Jupyter Notebook" />
+</p>
 
 ---
 
 ### Stats
 
 <img src="https://github-readme-stats-posed.vercel.app/api/top-langs/?username=unposed&layout=compact&hide_border=true&langs_count=6&card_width=900&bg_color=000000&title_color=ffffff&text_color=ffffff&count_private=false&exclude_forks=true&exclude_repo=unposed.github.io,github-readme-stats,skills-introduction-to-github,FocusTycoon" width="100%" />
+
+---
 
 ### About
 
@@ -60,14 +79,14 @@
     <td align="center">
       ESP32 and Arduino<br>
       C++ and PlatformIO<br>
-      Python and Data Science<br>
+      Python and Data Science
     </td>
     <td align="center">
       KiCad<br>
-      Fusion360<br>
+      Fusion360
     </td>
     <td align="center">
-      Becoming an electrical Engineer<br>
+      Becoming an electrical Engineer
     </td>
   </tr>
 </table>
