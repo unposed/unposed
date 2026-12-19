@@ -33,7 +33,7 @@
 
 **Tooling**
 
-<img src="https://skillicons.dev/icons?i=linux,debian,git,github,clion,pycharm,idea&theme=dark" />
+<img src="https://skillicons.dev/icons?i=linux,debian,git,github,vscode,jupyter&theme=dark" />
 
 ---
 
