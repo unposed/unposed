@@ -33,7 +33,8 @@
 
 **Tooling**
 
-<img src="https://skillicons.dev/icons?i=linux,debian,git,github,vscode,jupyter&theme=dark" />
+<img src="https://skillicons.dev/icons?i=linux,debian,git,github,vscode&theme=dark" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="48" />
 
 ---
 
