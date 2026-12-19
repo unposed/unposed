@@ -25,7 +25,7 @@
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,bash&theme=dark" />
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,bash,latex&theme=dark" />
 
 **Embedded**
 
