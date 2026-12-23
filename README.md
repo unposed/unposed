@@ -46,10 +46,11 @@
 <p>
   <img src="https://skillicons.dev/icons?i=linux&theme=dark" title="Linux" />
   <img src="https://skillicons.dev/icons?i=debian&theme=dark" title="Debian" />
-  <img src="https://skillicons.dev/icons?i=git&theme=dark" title="Git" />
-  <img src="https://skillicons.dev/icons?i=github&theme=dark" title="GitHub" />
   <img src="https://skillicons.dev/icons?i=vscode&theme=dark" title="Visual Studio Code" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="48" title="Jupyter Notebook" />
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" title="Git" />
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" title="GitHub" />
+ 
 </p>
 
 ---
